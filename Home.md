@@ -8,3 +8,7 @@ Follow us on [facebook] (https://www.facebook.com/pages/Clojure-Summer-School-20
 
 # Event page
 Check out the [event page] (https://www.facebook.com/events/1452316908395381) and let us know you're comming
+
+#Contacts
+
+alex.gherega@gmail.com
