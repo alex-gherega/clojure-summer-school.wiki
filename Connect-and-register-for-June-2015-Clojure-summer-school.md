@@ -5,3 +5,6 @@ Please check in this form so we can save you a sit [registration form](https://d
 
 # Facebook
 Follow us on [facebook] (https://www.facebook.com/pages/Clojure-Summer-School-2015-Bucharest/549826708491302)
+
+# Event page
+Check out the [event page] (https://www.facebook.com/events/1452316908395381) and let us know you're comming
