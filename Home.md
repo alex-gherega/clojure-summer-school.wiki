@@ -9,7 +9,7 @@ Follow us on [facebook] (https://www.facebook.com/pages/Clojure-Summer-School-20
 # Event ![Event page](http://saintbridget.org/wp-content/themes/stbridget/images/icon-event.png)
 Check out the [event page] (https://www.facebook.com/events/1452316908395381) and let us know you're comming
 
-#Contacts
+# Contacts ![Contacts](http://media.idownloadblog.com/wp-content/uploads/2013/11/Gmail-2.7182-for-iOS-app-icon-small-55x55.png)
 
 alex.gherega@gmail.com
 
