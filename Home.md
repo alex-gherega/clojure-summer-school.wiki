@@ -11,6 +11,7 @@ Check out the [event page] (https://www.facebook.com/events/1452316908395381) an
 
 # Contacts ![Contacts](http://media.idownloadblog.com/wp-content/uploads/2013/11/Gmail-2.7182-for-iOS-app-icon-small-55x55.png)
 
+# --------------------
 alex.gherega@gmail.com
 
 ![CSC](https://scontent-fra3-1.xx.fbcdn.net/hphotos-xpt1/v/t1.0-9/11231680_549834508490522_2247345207777747865_n.png?oh=61c3644312da27b116e8f516122b1bf3&oe=55FF8820)
