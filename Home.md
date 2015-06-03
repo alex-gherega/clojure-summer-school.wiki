@@ -14,4 +14,4 @@ Check out the [event page] (https://www.facebook.com/events/1452316908395381) an
 alex.gherega@gmail.com
 
 # ________
-![CSC](https://scontent-fra3-1.xx.fbcdn.net/hphotos-xpt1/v/t1.0-9/11231680_549834508490522_2247345207777747865_n.png?oh=61c3644312da27b116e8f516122b1bf3&oe=55FF8820)
+![CSC](https://scontent-fra3-1.xx.fbcdn.net/hphotos-xta1/v/t1.0-9/11329774_549964248477548_6322830404879935075_n.png?oh=a4bc52d8261b9cb659f319611617f9c9&oe=55FE548A)
