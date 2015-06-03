@@ -1,6 +1,6 @@
 Welcome to the clojure-summer-school wiki!
 
-# ![Register](http://images.sodahead.com/polls/001344557/green_plus_sign_hi_answer_2_small.png) Register
+# [![Register](http://images.sodahead.com/polls/001344557/green_plus_sign_hi_answer_2_small.png)]() Register
 Please check in this form so we can save you a sit [registration form](https://docs.google.com/forms/d/1hqi6dTFoCtFBMctChfyK-D85R3Jbd9RuJz8Oqi4MNtg/viewform?c=0&w=1)
 
 # ![Facebook](http://images.sodahead.com/polls/004690942/07154469_9c4KRaycE_answer_1_small.jpeg) Visit us!
