@@ -4,7 +4,7 @@ We'll be using the emacs IDE together with cider-repl and leiningen.
 use the config in .emacs.d from this git repo [cider-emacs](https://github.com/alex-gherega/cider-emacs)
 
 ### VirtualBox with Ubuntu 14.04
-you can find a .vdi VirtualBox disk image with all the basics you need to start the course under this repo in [this folder](https://drive.google.com/folderview?id=0B9ISrAghWxWWfkpkam1TdElULWV0NlZNb0FzTFUwbUJMTWZQMnN3aTU1aGx4NXhEaHRIUlU&usp=sharing)
+you can find a .vdi VirtualBox disk image with all the basics you need to start the course under this repo in [this folder](https://drive.google.com/folderview?id=0B_Mph2itHgpSfkxZYVVmOE91anczcExhNENpTFRJdE1pbENXc0pBTzh1djJlYkZnVUs4bVk&usp=sharing)
 
 The use of the VirtualBox vdi and .emacs.d config is subject to this license:
 
